@@ -14,7 +14,7 @@ app.use(express.urlencoded({ extended: true }));
 // 3: Views code
 // BSSR - Backend Server Side Rendering
 app.set("views", "views");
-app.set("view engine", "ejs")
+app.set("view engine", "ejs");
 
 
 // 4: Routing code
