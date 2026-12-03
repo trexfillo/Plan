@@ -171,24 +171,20 @@
                     </div>
                     <div class="additionalSkills">
                         <div class="askill">
-                            <img src="/author/btn_icon/Icons.png" style="margin: 0;" class="icons">
+                            <span class="skill-icon" aria-hidden="true"></span>
                             <p class="ast" style="margin: 0;"><%= user.extra_skills[0] %></p>
                         </div>
                         <div class="askill">
-                            <img src="/author/btn_icon/Icons.png" style="margin: 0;" class="icons">
+                            <span class="skill-icon" aria-hidden="true"></span>
                             <p class="ast" style="margin: 0;"><%= user.extra_skills[1] %></p>
                         </div>
                         <div class="askill">
-                            <img src="/author/btn_icon/Icons.png" style="margin: 0;" class="icons">
+                            <span class="skill-icon" aria-hidden="true"></span>
                             <p class="ast" style="margin: 0;"><%= user.extra_skills[2] %></p>
                         </div>
                         <div class="askill">
-                            <img src="/author/btn_icon/Icons.png" style="margin: 0;" class="icons">
+                            <span class="skill-icon" aria-hidden="true"></span>
                             <p class="ast" style="margin: 0;"><%= user.extra_skills[3] %></p>
-                        </div>
-                        <div class="askill">
-                            <img src="/author/btn_icon/Icons.png" style="margin: 0;" class="icons">
-                            <p class="ast" style="margin: 0;"><%= user.extra_skills[4] %></p>
                         </div>
                     </div>
                 </div>
@@ -295,6 +291,90 @@
                         left: 516.55px;
                         top: 62.26px;
                     ">
+                </div>
+                <div class="middle_frame_myServices">
+                    <h2 style="
+                        /* my services */
+
+                        position: relative;
+                        width: 193px;
+                        height: 40px;
+                        margin: 0;
+
+                        /* H2 - 32px */
+                        font-family: 'Inter';
+                        font-style: normal;
+                        font-weight: 700;
+                        font-size: 32px;
+                        line-height: 123.6%;
+                        /* identical to box height, or 40px */
+                        text-transform: capitalize;
+
+                        /* Black */
+                        color: #2B2B2B;
+                        ">My Services</h2>
+                    <p style="
+                        position: relative;
+                        width: 438px;
+                        height: 68px;
+                        margin-top: 25px;
+                        margin-bottom: 25px;
+
+                        /* P-15px paragraph */
+                        font-family: 'Inter';
+                        font-style: normal;
+                        font-weight: 400;
+                        font-size: 15px;
+                        line-height: 24px;
+                        /* or 160% */
+                        text-align: center;
+                        text-transform: capitalize;
+                        font-feature-settings: 'calt' off, 'kern' off;
+
+                        /* Paragraph Font */
+                        color: #767676;
+                    "><%= user.service_desc %></p>
+                    <div class="services">
+                        <div class="serve1">
+                            <div class="webDev" id="service_boxes">
+                                <img src="/author/service_icons/coding.svg" alt="" class="serviceIMG">
+                                <h3 class="serviceH3">Web Development</h3>
+                                <p class="serviceP">Blog, E-Commerce</p>
+                            </div>
+                            <div class="uiDesign" id="service_boxes">
+                                <img src="/author/service_icons/illustration.svg" alt="" class="serviceIMG">
+                                <h3 class="serviceH3">UI/UX Design</h3>
+                                <p class="serviceP">Mobile Apps, Website Designs</p>
+                            </div>
+                            <div class="soundDesign" id="service_boxes">
+                                <img src="/author/service_icons/Microphone.svg" alt="" class="serviceIMG">
+                                <h3 class="serviceH3">Sound Design</h3>
+                                <p class="serviceP">Voice over, Beat Making</p>
+                            </div>
+                        </div>
+                        
+                        <div class="serve1">
+                            <div class="gameDesign" id="service_boxes">
+                                <img src="/author/service_icons/game-development.svg" alt="" class="serviceIMG">
+                                <h3 class="serviceH3">Game Design</h3>
+                                <p class="serviceP">Character Design, Props & Objects</p>
+                            </div>
+                            <div class="photography" id="service_boxes">
+                                <img src="/author/service_icons/Photographer.svg" alt="" class="serviceIMG">
+                                <h3 class="serviceH3">Photography</h3>
+                                <p class="serviceP">Portrait, Product Photography</p>
+                            </div>
+                            <div class="advertising" id="service_boxes">
+                                <h3 class="serviceH3">Advertising</h3>
+                                <p class="serviceP">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vitae nulla diam in ac dictum a urna viverra morbi. </p>
+                                <a class="serviceLink" href="#" style="
+                                    margin-top: 12px;
+                                    color: #ffb400;
+                                    font: 600 12px Inter, Arial, sans-serif;
+                                ">ORDER NOW ></a>
+                            </div>
+                        </div>
+                    </div>
                 </div> 
             </div>
             <div class="right_frame">
