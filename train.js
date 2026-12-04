@@ -10,16 +10,18 @@ masalani yechimi:
 */
 
 function countLetter(letter, stringValue) {
-    let count = 0;
-    for (let i = 0; i < stringValue.length; i++) {
-        if (stringValue[i] === letter) {
-            count++;
-        }
+  let count = 0;
+  const stringLower = stringValue.toLowerCase();
+  for (let i = 0; i < stringLower.length; i++) {
+    if (stringLower[i] === letter) {
+      count++;
     }
-    return count;
-}
+  }
+ 
+  console.log("Result:", count);
+};
 
-console.log("Result:", countLetter("a", "Alphabet"));
+countLetter('a', 'Alphabet');
 
 
 // console.log("Jack Ma maslahatlari");
