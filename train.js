@@ -19,7 +19,7 @@ function countLetter(letter, stringValue) {
     return count;
 }
 
-console.log(countLetter("a", "Alphabet"));
+console.log("Result:", countLetter("a", "Alphabet"));
 
 
 // console.log("Jack Ma maslahatlari");
